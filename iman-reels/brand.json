@@ -1,0 +1,11 @@
+{
+  "voice": "ar-IQ-BasselNeural",
+  "info": {
+    "hours": "يومياً ٢ الظهر - ١٠ الليل",
+    "address": "بابل - جبلة - شارع الأطباء - مجمع النخبة الطبي",
+    "phone": "0777 772 8840"
+  },
+  "endCardSeconds": 3,
+  "minSeconds": 20,
+  "maxSeconds": 40
+}

@@ -1,0 +1,22 @@
+{
+  "name": "iman-reels",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "reel": "node tools/make-reel.mjs"
+  },
+  "dependencies": {
+    "@fontsource/almarai": "^5.3.1",
+    "@fontsource/cairo": "^5.3.1",
+    "@fontsource/tajawal": "^5.3.1",
+    "@remotion/bundler": "^4.0.551",
+    "@remotion/cli": "^4.0.551",
+    "@remotion/renderer": "^4.0.551",
+    "@types/react": "^19.3.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.551",
+    "typescript": "^7.1.2"
+  }
+}

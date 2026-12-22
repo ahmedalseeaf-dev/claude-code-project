@@ -1,0 +1,15 @@
+# installed packages and build output
+node_modules/
+iman-reels/public/build/
+iman-reels/output/
+
+# secrets
+.env
+.env.*
+*.pem
+*.key
+
+# held back until the owner decides (third-party references, raw in-store footage)
+iman-reels/assets/brand-refs/
+iman-reels/assets/clips/
+iman-reels/public/kid/pharmacy.mp4
