@@ -8,6 +8,7 @@
   },
   "dependencies": {
     "@fontsource/almarai": "^5.3.1",
+    "@fontsource/aref-ruqaa-ink": "^5.3.1",
     "@fontsource/cairo": "^5.3.1",
     "@fontsource/tajawal": "^5.3.1",
     "@remotion/bundler": "^4.0.551",

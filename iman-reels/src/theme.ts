@@ -15,5 +15,7 @@ export const scheme = (bg: Bg) =>
         line: C.burgundy, logo: "brand/logo-burgundy.png" };
 
 export const FONT = "Almarai";
+// خط العناوين: رقعة يدوية مجانية (أقرب بديل لأسلوب الكتابة اليدوية)
+export const TITLE_FONT = "ArefRuqaaInk";
 export const FPS = 30;
 export const TRANSITION = 10; // frames

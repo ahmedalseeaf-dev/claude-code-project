@@ -3,7 +3,7 @@ import {
   AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, continueRender, delayRender,
   interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing,
 } from "remotion";
-import { C, FONT, FPS, TRANSITION, scheme, Bg } from "./theme";
+import { C, FONT, FPS, TITLE_FONT, TRANSITION, scheme, Bg } from "./theme";
 import { ReelProps, Scene, Word } from "./types";
 
 const GAP = 0.45; // ثواني صمت بعد كل مشهد
@@ -30,6 +30,7 @@ export const useFonts = () => {
     const faces = [400, 700, 800].map(
       (w) => new FontFace(FONT, `url(${staticFile(`fonts/almarai-arabic-${w}-normal.woff2`)})`, { weight: String(w) }),
     );
+    faces.push(new FontFace(TITLE_FONT, `url(${staticFile("fonts/aref-ruqaa-ink-arabic-700-normal.woff2")})`, { weight: "700" }));
     for (const w of [700, 800]) {
       faces.push(new FontFace(FONT, `url(${staticFile(`fonts/almarai-latin-${w}-normal.woff2`)})`,
         { weight: String(w), unicodeRange: "U+0000-00FF" }));
@@ -149,7 +150,7 @@ const Title: React.FC<{ text: string; highlight?: string; bg: Bg; size: number; 
   const hl = (highlight ?? "").trim();
   let k = 0;
   return (
-    <div style={{ color: sc.ink, fontSize: size, fontWeight: 800, lineHeight: 1.28 }}>
+    <div style={{ color: sc.ink, fontFamily: TITLE_FONT, fontSize: size * 1.12, fontWeight: 700, lineHeight: 1.45 }}>
       {text.split("\n").map((line, li) => {
         // نجعل العبارة المميزة (حتى لو أكثر من كلمة) قطعة واحدة
         const parts: string[] = [];
